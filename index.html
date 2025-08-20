@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>News Homepage</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">NEWS</div>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">New</a></li>
+          <li><a href="#">Popular</a></li>
+          <li><a href="#">Trending</a></li>
+          <li><a href="#">Categories</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main-grid">
+      <!-- Left Feature -->
+      <section class="feature">
+        <img id="main-img" src="" alt="Main News"/>
+        <div class="feature-content">
+          <h1 id="main-title">Loading headline...</h1>
+          <p id="main-desc">Please wait while we fetch the news.</p>
+          <a id="main-link" href="#" target="_blank"><button>READ MORE</button></a>
+        </div>
+      </section>
+
+      <!-- Right Sidebar News -->
+      <aside class="sidebar">
+        <h2>New</h2>
+        <ul id="sidebar-news"></ul>
+      </aside>
+    </main>
+
+    <!-- Bottom 3 Cards -->
+    <section class="bottom-section" id="bottom-news">
+      <!-- JS will populate cards -->
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
